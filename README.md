@@ -99,5 +99,3 @@ Contributions are welcome! If you’d like to add new concepts or improve exampl
 ## 📜 License
 
 This project is licensed under the MIT License.
-
-```
